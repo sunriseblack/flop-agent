@@ -48,6 +48,15 @@ class FirstSessionOutputTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.review(raw=b": keepalive\n\ndata: [DONE]\n\n")
 
+    def test_incomplete_reasoning_and_wrapped_answer_are_rejected(self):
+        # Reduced examples for the cutoff reported on network #1338. No operator output is included.
+        complete = json.dumps(self.answer).encode()
+        for raw in (b"I still need to compare the second passage",
+                    complete[:-1], b"<think>Compare sources.</think>\n" + complete):
+            with self.subTest(raw_prefix=raw[:10]), self.assertRaises(ValueError):
+                self.review(raw=raw)
+        self.assertTrue(self.review(raw=complete)["mechanical_pass"])
+
     def test_exact_byte_cap_and_one_byte_over_including_utf8(self):
         raw = json.dumps(self.answer, ensure_ascii=False).encode()
         exact = raw + b" " * (8192 - len(raw))
