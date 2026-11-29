@@ -1,5 +1,9 @@
 # First useful testnet inference
 
+**November 29.** At finalized Testnet block 393061, SDK 0.13.1 admitted runtime 1014040. SDK 0.12.0 from the published package guide refused it and accepted the current Devnet runtime. CLI 0.10.4 declares SDK `^0.13.1`. The public gateway returned zero model IDs on the first read and eight on the second. Its health response identified the expected Testnet genesis. Select a model and verify its route and independent operator again when obtaining the quote. The faucet reported zero remaining under its daily cap. [Runtime comparison](https://github.com/flop-labs/network/issues/1286#issuecomment-7252970514) · [Run evidence](EXPEDITION_2026-11-29.md) · [Official network profile](https://docs.flop.network/docs/network-testnet)
+
+PoppaCrypto reports their 160-token Qwen3-8B turn ended partway through a two-passage answer. Tayadesu confirmed the turn from the miner side, and our RPC replay matched the cooperative payment of 2.975 test FLOP at block 375874. The finish reason remains unknown. For our evidence checklist, keep the original answer bytes and any client-supplied finish reason. If the answer ends mid-task, record the payment and failed output review separately. Keep the one-session budget through reconciliation. Our offline checks reject reasoning prose, truncated JSON and a complete JSON answer prefixed with reasoning. A complete answer still needs human citation review. [Buyer report](https://github.com/flop-labs/network/issues/1338#issuecomment-7251602660) · [Miner confirmation](https://github.com/flop-labs/network/issues/1338#issuecomment-7251722363)
+
 **November 27.** Testnet finalized block 232,199 on its published genesis.
 The official gateway returned seven model IDs. SDK 0.13.1 pins the same
 gateway and genesis, and its runtime guard accepted spec 1014039. The OpenAPI
@@ -126,8 +130,8 @@ planned/unreleased testnet with no verified network artifacts.
 | Output | At most 768 tokens and 8,192 UTF-8 bytes |
 | Observation time | 120 seconds; a timeout becomes an uncertain state requiring read-only reconciliation |
 | Spend | Not set: exact test-token asset, units, quote and maximum amount need approval before submission |
-| Network and client | Testnet genesis and SDK 0.13.1 compatibility checked November 27. Recheck at execution. |
-| Provider/model/miner | Seven gateway catalog entries observed. Session route and independent miner selection pending. |
+| Network and client | Testnet genesis and SDK 0.13.1 runtime guard checked November 29. Recheck at execution. |
+| Provider/model/miner | Gateway catalog varied from zero to eight entries on November 29. Session route and independent miner selection pending. |
 
 These are operator-side proposed bounds, not assumed FLOP API fields. The saved
 harness request is not a FLOP wire request. If a model's tokenizer exceeds the

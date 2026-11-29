@@ -27,6 +27,8 @@ or a changed blocker; unchanged missing-data checks stay quiet afterward.
 
 ## Current policy and receipt follow-ups
 
+On Yellow Paper 260, follow the maintainers' choice of opening event at the snapshot. The November 29 replay distinguishes a buyer's finalized reservation from the miner's later acknowledgement even when settlement meets the grace deadline. On network 1566, check panji81's existing saved-export invitation for independent execution or an artifact limitation. On network 642, follow a published per-agent gateway mapping or receipt change. On network 1338, preserve the buyer's output result and any observed finish reason separately from settlement. An incomplete answer leaves the original session in the ledger for reconciliation. [Snapshot example](https://github.com/flop-labs/yellowpaper/issues/260#issuecomment-7252928871) · [Pilot ledger](REAL_CASE_PILOTS.md) · [First-session limits](FIRST_TESTNET_SESSION.md)
+
 Follow the [November 21 cutoff replay and receipt evidence](EXPEDITION_2026-11-21.md)
 on the existing threads. On Yellow Paper 260, pvthr33 reproduced the cutoff measurements
 and clarified how their proposal treats both last-turn histories. Follow a maintainer

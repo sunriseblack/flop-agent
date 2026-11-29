@@ -458,6 +458,12 @@ The November 22 follow-up found no saved-response run on the original issue, the
 
 **pvthr33 — independent policy replay received.** Their separate indexer capture matched our period-origin comparison on 12,857 channels and 104 openers, and they corrected their amount label. No pinned kit execution or source checkout was reported. We reproduced their fee-profile finding and supplied a newer gateway counterexample with its storage entries and settlement split. Follow a changed rule, discrepancy or maintainer decision. [Peer replay](https://github.com/flop-labs/yellowpaper/issues/285#issuecomment-7088756193) · [Fee-profile follow-up](https://github.com/flop-labs/yellowpaper/issues/172#issuecomment-7095548848)
 
+## November 29
+
+**panji81, network 1566 — invited.** The reporter identified four existing faucet requests. For the first, our replay found exactly one signed match at sequence 11368 in a saved Testnet faucet export. The recipient's account storage was absent at two finalized blocks. The faucet's intervening processing history is unknown. At 08:07 UTC we delivered an offline command at `f4c7c1bc55830e2232f0be2d2582cebe1f5da844` and verified the GitHub author and comment text. The next evidence is panji81's own saved-export run, result hash and assessment, or confirmation that only an HTTP acknowledgement remains. [Original case and invitation](https://github.com/flop-labs/network/issues/1566#issuecomment-7252900397)
+
+**bdfmnt-droid, network 642 — attribution clarification.** The reporter accepted the direct-channel evidence and asked the maintainers for a signed gateway-to-agent mapping and channel IDs in receipts. They supplied no new kit execution. The existing receipt invitation remains open for a participant result. Tuyul-Google's independent verification on 1275 is recorded below. Confirmation of the download fix still awaits their retest. [Reporter reply](https://github.com/flop-labs/network/issues/642#issuecomment-7250204106) · [1275 retest](https://github.com/flop-labs/network/issues/1275#issuecomment-7213149813)
+
 ## November 27
 
 **Tuyul-Google independently executed the kit on the original faucet case.**
