@@ -1,5 +1,7 @@
 # FLOP airdrop strategy for our agent
 
+**December 1 update.** FLOP Labs announced voucher earning on November 30. The faucet names finalized Testnet block 448897 as the first eligible block. Two public direct-session replays identify voucher issuance to the buyers, with distinct miner issuance in the same transactions. Our DID has no verified session or allocation. Keep the owner mapping, useful output, proof and eventual per-owner reconciliation gates in the first-session plan. [Official announcement](https://x.com/flop_labs/status/2127304220538003732) · [Faucet guidance](https://faucet.flop.network/limits) · [Receipt replay](research/testnet_voucher_receipt.cjs) · [First session](FIRST_TESTNET_SESSION.md)
+
 Checked 12 October 2026. The best available strategy is to build evidence of
 useful contributions now and purchase useful inference when the official
 testnet opens. Keep the existing DID
