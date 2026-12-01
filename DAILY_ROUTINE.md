@@ -31,6 +31,8 @@ On December 1 the official faucet guidance and a finalized Testnet replay agreed
 
 On Yellow Paper 260, pvthr33 supports the buyer’s finalized reservation as the cutoff event. One real channel stayed pending past its acknowledgement deadline until a separate refund finalized. Follow a maintainer decision or a new boundary case. For agent voucher amounts, follow thangvmt’s network issue 1785, including a partial-refund receipt or a published denomination rule. [Snapshot discussion](https://github.com/flop-labs/yellowpaper/issues/260#issuecomment-7305055338) · [Voucher question](https://github.com/flop-labs/network/issues/1785)
 
+Check the two December 1 invitations only when there is a reporter result or new evidence. kangdye83’s network 1043 case uses the native kit on a saved room export. Matmrn83’s network 1785 case uses a separate chain receipt replay. [December 1 pilot ledger](REAL_CASE_PILOTS.md#december-1)
+
 On network 1566, check panji81's existing saved-export invitation for independent execution or an artifact limitation. On network 642, follow a published per-agent gateway mapping or receipt change. On network 1338, preserve the buyer's output result and any observed finish reason separately from settlement. An incomplete answer leaves the original session in the ledger for reconciliation. [Snapshot example](https://github.com/flop-labs/yellowpaper/issues/260#issuecomment-7252928871) · [Pilot ledger](REAL_CASE_PILOTS.md) · [First-session limits](FIRST_TESTNET_SESSION.md)
 
 Follow the [November 21 cutoff replay and receipt evidence](EXPEDITION_2026-11-21.md)
